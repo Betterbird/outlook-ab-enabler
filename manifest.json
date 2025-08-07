@@ -1,0 +1,35 @@
+{
+  "manifest_version": 2,
+  "name": "Outlook Address Book Enabler",
+  "description": "Enables the Outlook address book in Thunderbird",
+  "version": "1.1.1",
+  "author": "The Betterbird Project, Jörg Knobloch",
+  "homepage_url": "https://github.com/Betterbird/outlook-ab-enabler",
+  "applications": {
+    "gecko": {
+      "id": "outlook-ab-enabler@jorgk.com",
+      "strict_min_version": "115.0",
+      "strict_max_version": "142.*"
+    }
+  },
+  "icons": {
+    "16": "outlook.svg",
+    "32": "outlook.svg",
+    "64": "outlook.svg"
+  },
+  "experiment_apis": {
+    "OutlookABEnabler": {
+      "schema": "schema.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "paths": [
+          ["OutlookABEnabler"]
+        ],
+        "events": ["startup"],
+        "script": "experiments.js"
+      }
+    }
+  }
+}
